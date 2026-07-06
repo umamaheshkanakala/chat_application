@@ -1,0 +1,29 @@
+.header {
+    background-color: #203d28;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.left_grid {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.header .right_grid img {
+    border-radius: 50%;
+}
+
+.right_grid {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+
+}
